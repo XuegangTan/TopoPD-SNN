@@ -1,10 +1,5 @@
 # TopoPD-SNN
 
-This repository provides only the core model implementation of TopoPD-SNN for retinal vessel segmentation.
-
-A frozen U-Net supplies coarse logits and full-resolution features. A topology-event
-head predicts a spatial gate for four recurrent residual updates. During learning,
-Topo-MPD uses a detached copy of the event probabilities to modulate the surrogate gradient.
 
 ## Installation
 
